@@ -23,4 +23,4 @@ Estimates assume agent-driven development with you running tests on a Windows PC
 
 - **A truly universal hook is viable but has a low ceiling.** FoveaXR shows it can be done, and its own limitations list shows where it breaks. For flatscreen mods in particular, render-target and eye-index ambiguity make heuristics unreliable.
 - **Per-title integration where source exists is clearly more straightforward**, and UEVR is the obvious target: open source, C++ plugin API, D3D11 and D3D12, and one integration covers a whole engine family.
-- **Closed-source mods (R.E.A.L., VorpX) can only be reached through layer A/B.** Treat them as a later phase, ideally by contributing profiles or heuristics to FoveaXR instead of building a competing hook.
+- **Closed-source mods (R.E.A.L., VorpX) can only be reached through layer A/B.** They are **out of scope** for this project (scope decision, 2026-12-20). FoveaXR remains the option for them.
